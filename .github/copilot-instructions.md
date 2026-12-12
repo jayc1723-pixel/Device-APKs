@@ -18,6 +18,9 @@ This repository contains Android APK research, design, and requested app work. A
 ## Files and sources
 
 - Keep generated builds and caches out of source control.
-- Store APK, AAB, and other binary release artifacts using Git LFS.
+- The APK/APKM files listed in `docs/apk-reference-inventory.md` are reference metadata from the maintainer's archive; their binary payloads are not in this public repository.
+- Download an APK/APKM only when the task needs it, preferring the app publisher's official source. If an exact version is required, verify its SHA-256 against the inventory when possible; report when the exact artifact cannot be obtained.
+- Do not commit or otherwise redistribute third-party APK/APKM files unless their license or explicit permission allows redistribution. Keep non-redistributable downloads out of commits and PRs.
+- Store APK, APKM, AAB, and other binary release artifacts using Git LFS only when redistribution is permitted.
 - Record the app or source provenance, license, and version when adding a downloaded APK or external asset.
 - Do not commit secrets, signing keys, API keys, or credentials.
